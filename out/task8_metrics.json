@@ -1,0 +1,6 @@
+{
+  "max_abs_diff": 1.4930963516235352e-05,
+  "argmax_agreement": 1.0,
+  "torch_ms": 2.131,
+  "ort_ms": 0.845
+}

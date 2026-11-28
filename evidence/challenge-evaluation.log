@@ -1,0 +1,54 @@
+scene_000.png: gt=6 pred=6
+scene_001.png: gt=6 pred=6
+scene_002.png: gt=3 pred=3
+scene_003.png: gt=4 pred=4
+scene_004.png: gt=5 pred=5
+scene_005.png: gt=4 pred=4
+scene_006.png: gt=6 pred=6
+scene_007.png: gt=4 pred=4
+scene_008.png: gt=4 pred=4
+scene_009.png: gt=4 pred=4
+scene_010.png: gt=5 pred=5
+scene_011.png: gt=6 pred=6
+scene_012.png: gt=4 pred=4
+scene_013.png: gt=5 pred=5
+scene_014.png: gt=5 pred=5
+scene_015.png: gt=6 pred=6
+scene_016.png: gt=3 pred=3
+scene_017.png: gt=6 pred=6
+scene_018.png: gt=3 pred=3
+scene_019.png: gt=5 pred=5
+scene_020.png: gt=6 pred=6
+scene_021.png: gt=6 pred=6
+scene_022.png: gt=3 pred=3
+scene_023.png: gt=6 pred=6
+scene_024.png: gt=5 pred=5
+scene_025.png: gt=3 pred=3
+scene_026.png: gt=6 pred=6
+scene_027.png: gt=4 pred=4
+scene_028.png: gt=3 pred=3
+scene_029.png: gt=6 pred=6
+scene_030.png: gt=6 pred=6
+scene_031.png: gt=4 pred=4
+scene_032.png: gt=5 pred=5
+scene_033.png: gt=5 pred=5
+scene_034.png: gt=4 pred=4
+scene_035.png: gt=6 pred=6
+scene_036.png: gt=4 pred=4
+scene_037.png: gt=6 pred=6
+scene_038.png: gt=3 pred=3
+scene_039.png: gt=4 pred=4
+{
+  "scenes": 40,
+  "gt": 189,
+  "pred": 189,
+  "tp": 189,
+  "precision": 1.0,
+  "recall": 1.0,
+  "shape_acc": 0.6772,
+  "colour_acc": 1.0,
+  "p50_ms": 66.94,
+  "p95_ms": 128.84
+}
+Classical shape accuracy: 1.0
+Hybrid shape accuracy: 0.6772

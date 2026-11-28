@@ -1,0 +1,15 @@
+Processed 50/450 accuracy=1.0000
+Processed 100/450 accuracy=1.0000
+Processed 150/450 accuracy=1.0000
+Processed 200/450 accuracy=1.0000
+Processed 250/450 accuracy=1.0000
+Processed 300/450 accuracy=1.0000
+Processed 350/450 accuracy=1.0000
+Processed 400/450 accuracy=1.0000
+Processed 450/450 accuracy=1.0000
+{
+  "requests": 450,
+  "api_accuracy": 1.0,
+  "p50_ms": 7.31,
+  "p95_ms": 20.44
+}

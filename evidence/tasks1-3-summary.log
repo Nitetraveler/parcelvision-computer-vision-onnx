@@ -1,0 +1,86 @@
+========== TASK 1 DATASET METRICS ==========
+{
+  "scenes": 40,
+  "objects": 189,
+  "by_shape": {
+    "triangle": 64,
+    "square": 67,
+    "circle": 58
+  },
+  "by_colour": {
+    "red": 70,
+    "blue": 58,
+    "green": 61
+  },
+  "mean_bbox_wh": [
+    59.2,
+    59.0
+  ],
+  "foreground_ratio": 0.0359
+}
+========== TASK 2 SEGMENTATION METRICS ==========
+{
+  "scenes": 40,
+  "psnr_noisy": 18.0311,
+  "psnr_gauss": 28.2842,
+  "psnr_median": 33.61,
+  "mean_otsu": 110.725,
+  "mean_iou": 0.9893,
+  "min_iou": 0.9808,
+  "edge_recall_gray": 0.4646,
+  "edge_recall_sat": 0.9999
+}
+========== TASK 3 CLEAN DETECTION ==========
+{
+  "set": "clean",
+  "scenes": 40,
+  "gt": 189,
+  "pred": 189,
+  "tp": 189,
+  "precision": 1.0,
+  "recall": 1.0,
+  "shape_acc": 1.0,
+  "colour_acc": 1.0,
+  "ms_per_image": 31.82
+}
+========== TASK 3 NOISY DETECTION ==========
+{
+  "set": "noisy",
+  "scenes": 40,
+  "gt": 189,
+  "pred": 189,
+  "tp": 189,
+  "precision": 1.0,
+  "recall": 1.0,
+  "shape_acc": 1.0,
+  "colour_acc": 1.0,
+  "ms_per_image": 26.12
+}
+========== GENERATED DATASET SIZE ==========
+66M	data
+1.4M	out
+72K	evidence
+
+========== RESOURCE AVAILABILITY ==========
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       1.5Gi       2.5Gi        14Mi       3.9Gi       6.1Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1   29G   11G   18G  38% /
+
+========== REQUIRED DELIVERABLES ==========
+PASS: gen_dataset.py
+PASS: ascii_view.py
+PASS: inspect_image.py
+PASS: dataset_stats.py
+PASS: segmentation.py
+PASS: task2_preprocess.py
+PASS: shape_rules.py
+PASS: task3_detect.py
+PASS: out/task1_stats.json
+PASS: out/task2_metrics.json
+PASS: out/task3_clean_metrics.json
+PASS: out/task3_noisy_metrics.json
+PASS: docs/tasks1-3-notes.md
+
+========== BATCH DELIVERABLE CHECK COMPLETE ==========

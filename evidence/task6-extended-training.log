@@ -1,0 +1,211 @@
+Classes: ['circle', 'square', 'triangle']
+Training samples: 1800
+Validation samples: 450
+Trainable parameters: 548387
+CPU threads: 2
+Epoch 1/24 loss=1.0111 train_acc=0.4533 val_acc=0.5044 time=12.5s
+Epoch 2/24 loss=0.9092 train_acc=0.5339 val_acc=0.5289 time=12.2s
+Epoch 3/24 loss=0.8873 train_acc=0.5400 val_acc=0.5511 time=12.3s
+Epoch 4/24 loss=0.8529 train_acc=0.5450 val_acc=0.5733 time=12.0s
+Epoch 5/24 loss=0.7914 train_acc=0.5944 val_acc=0.6600 time=12.0s
+Epoch 6/24 loss=0.6753 train_acc=0.6761 val_acc=0.7622 time=12.3s
+Epoch 7/24 loss=0.5134 train_acc=0.7967 val_acc=0.9200 time=12.4s
+Epoch 8/24 loss=0.3093 train_acc=0.8883 val_acc=0.9356 time=12.3s
+Epoch 9/24 loss=0.1796 train_acc=0.9433 val_acc=0.9933 time=12.0s
+Epoch 10/24 loss=0.0951 train_acc=0.9756 val_acc=0.9867 time=12.3s
+Epoch 11/24 loss=0.0569 train_acc=0.9856 val_acc=1.0000 time=12.5s
+Epoch 12/24 loss=0.0578 train_acc=0.9844 val_acc=0.9933 time=12.1s
+Epoch 13/24 loss=0.0441 train_acc=0.9911 val_acc=0.9978 time=11.9s
+Epoch 14/24 loss=0.0311 train_acc=0.9922 val_acc=1.0000 time=12.2s
+Epoch 15/24 loss=0.0233 train_acc=0.9950 val_acc=1.0000 time=12.3s
+Epoch 16/24 loss=0.0171 train_acc=0.9972 val_acc=1.0000 time=12.6s
+Epoch 17/24 loss=0.0146 train_acc=0.9944 val_acc=1.0000 time=12.7s
+Epoch 18/24 loss=0.0189 train_acc=0.9961 val_acc=1.0000 time=13.2s
+Epoch 19/24 loss=0.0202 train_acc=0.9956 val_acc=1.0000 time=12.4s
+Epoch 20/24 loss=0.0193 train_acc=0.9928 val_acc=0.9978 time=13.1s
+Epoch 21/24 loss=0.0385 train_acc=0.9839 val_acc=1.0000 time=12.4s
+Epoch 22/24 loss=0.0123 train_acc=0.9983 val_acc=1.0000 time=13.1s
+Epoch 23/24 loss=0.0048 train_acc=1.0000 val_acc=1.0000 time=11.8s
+Epoch 24/24 loss=0.0050 train_acc=0.9994 val_acc=1.0000 time=12.7s
+Confusion matrix:
+[[150   0   0]
+ [  0 150   0]
+ [  0   0 150]]
+              precision    recall  f1-score   support
+
+      circle       1.00      1.00      1.00       150
+      square       1.00      1.00      1.00       150
+    triangle       1.00      1.00      1.00       150
+
+    accuracy                           1.00       450
+   macro avg       1.00      1.00      1.00       450
+weighted avg       1.00      1.00      1.00       450
+
+{
+  "n_params": 548387,
+  "val_acc": 1.0,
+  "confusion_matrix": [
+    [
+      150,
+      0,
+      0
+    ],
+    [
+      0,
+      150,
+      0
+    ],
+    [
+      0,
+      0,
+      150
+    ]
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.011124,
+      "train_acc": 0.4533,
+      "val_acc": 0.5044
+    },
+    {
+      "epoch": 2,
+      "loss": 0.909241,
+      "train_acc": 0.5339,
+      "val_acc": 0.5289
+    },
+    {
+      "epoch": 3,
+      "loss": 0.88728,
+      "train_acc": 0.54,
+      "val_acc": 0.5511
+    },
+    {
+      "epoch": 4,
+      "loss": 0.85294,
+      "train_acc": 0.545,
+      "val_acc": 0.5733
+    },
+    {
+      "epoch": 5,
+      "loss": 0.791378,
+      "train_acc": 0.5944,
+      "val_acc": 0.66
+    },
+    {
+      "epoch": 6,
+      "loss": 0.675348,
+      "train_acc": 0.6761,
+      "val_acc": 0.7622
+    },
+    {
+      "epoch": 7,
+      "loss": 0.513419,
+      "train_acc": 0.7967,
+      "val_acc": 0.92
+    },
+    {
+      "epoch": 8,
+      "loss": 0.309325,
+      "train_acc": 0.8883,
+      "val_acc": 0.9356
+    },
+    {
+      "epoch": 9,
+      "loss": 0.179634,
+      "train_acc": 0.9433,
+      "val_acc": 0.9933
+    },
+    {
+      "epoch": 10,
+      "loss": 0.095104,
+      "train_acc": 0.9756,
+      "val_acc": 0.9867
+    },
+    {
+      "epoch": 11,
+      "loss": 0.056873,
+      "train_acc": 0.9856,
+      "val_acc": 1.0
+    },
+    {
+      "epoch": 12,
+      "loss": 0.057752,
+      "train_acc": 0.9844,
+      "val_acc": 0.9933
+    },
+    {
+      "epoch": 13,
+      "loss": 0.04409,
+      "train_acc": 0.9911,
+      "val_acc": 0.9978
+    },
+    {
+      "epoch": 14,
+      "loss": 0.03107,
+      "train_acc": 0.9922,
+      "val_acc": 1.0
+    },
+    {
+      "epoch": 15,
+      "loss": 0.023306,
+      "train_acc": 0.995,
+      "val_acc": 1.0
+    },
+    {
+      "epoch": 16,
+      "loss": 0.017118,
+      "train_acc": 0.9972,
+      "val_acc": 1.0
+    },
+    {
+      "epoch": 17,
+      "loss": 0.014599,
+      "train_acc": 0.9944,
+      "val_acc": 1.0
+    },
+    {
+      "epoch": 18,
+      "loss": 0.018905,
+      "train_acc": 0.9961,
+      "val_acc": 1.0
+    },
+    {
+      "epoch": 19,
+      "loss": 0.020168,
+      "train_acc": 0.9956,
+      "val_acc": 1.0
+    },
+    {
+      "epoch": 20,
+      "loss": 0.019277,
+      "train_acc": 0.9928,
+      "val_acc": 0.9978
+    },
+    {
+      "epoch": 21,
+      "loss": 0.038535,
+      "train_acc": 0.9839,
+      "val_acc": 1.0
+    },
+    {
+      "epoch": 22,
+      "loss": 0.012293,
+      "train_acc": 0.9983,
+      "val_acc": 1.0
+    },
+    {
+      "epoch": 23,
+      "loss": 0.004792,
+      "train_acc": 1.0,
+      "val_acc": 1.0
+    },
+    {
+      "epoch": 24,
+      "loss": 0.005034,
+      "train_acc": 0.9994,
+      "val_acc": 1.0
+    }
+  ]
+}
+Total training time: 298.8s

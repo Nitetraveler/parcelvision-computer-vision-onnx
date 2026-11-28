@@ -1,0 +1,11 @@
+{
+  "scenes": 40,
+  "psnr_noisy": 18.0311,
+  "psnr_gauss": 28.2842,
+  "psnr_median": 33.61,
+  "mean_otsu": 110.725,
+  "mean_iou": 0.9893,
+  "min_iou": 0.9808,
+  "edge_recall_gray": 0.4646,
+  "edge_recall_sat": 0.9999
+}

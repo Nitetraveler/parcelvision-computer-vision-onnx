@@ -1,0 +1,66 @@
+{
+  "images": {
+    "astronaut": [
+      {
+        "label": "person",
+        "score": 0.998,
+        "box": [
+          20.8,
+          20.2,
+          362.1,
+          499.0
+        ]
+      }
+    ],
+    "chelsea": [
+      {
+        "label": "cat",
+        "score": 0.994,
+        "box": [
+          1.2,
+          6.4,
+          407.1,
+          294.7
+        ]
+      },
+      {
+        "label": "carrot",
+        "score": 0.614,
+        "box": [
+          241.4,
+          227.7,
+          289.0,
+          265.1
+        ]
+      }
+    ],
+    "coffee": [
+      {
+        "label": "cup",
+        "score": 0.995,
+        "box": [
+          163.6,
+          18.7,
+          420.6,
+          310.9
+        ]
+      },
+      {
+        "label": "dining table",
+        "score": 0.969,
+        "box": [
+          9.3,
+          0.0,
+          595.5,
+          395.1
+        ]
+      }
+    ]
+  },
+  "latency_ms": {
+    "astronaut": 1601.6,
+    "chelsea": 1456.8,
+    "coffee": 1508.9
+  },
+  "nms_match": true
+}

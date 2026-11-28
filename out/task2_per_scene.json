@@ -1,0 +1,362 @@
+[
+  {
+    "psnr_noisy": 18.044161463507734,
+    "psnr_gauss": 28.271098021610257,
+    "psnr_median": 33.53486399438937,
+    "otsu": 113.0,
+    "iou": 0.9852013057671382,
+    "edge_recall_gray": 0.052142279708973324,
+    "edge_recall_sat": 0.9987873888439773
+  },
+  {
+    "psnr_noisy": 18.072719639677068,
+    "psnr_gauss": 28.309127147339662,
+    "psnr_median": 33.58478364660131,
+    "otsu": 106.0,
+    "iou": 0.990230242688239,
+    "edge_recall_gray": 0.7954178767344304,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.157873611813457,
+    "psnr_gauss": 28.457564336163337,
+    "psnr_median": 33.75564552599058,
+    "otsu": 117.0,
+    "iou": 0.9953060637992145,
+    "edge_recall_gray": 0.44473684210526315,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.20214133998014,
+    "psnr_gauss": 28.51721480044204,
+    "psnr_median": 33.678089735387864,
+    "otsu": 108.0,
+    "iou": 0.9877197878872453,
+    "edge_recall_gray": 0.0,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.17278883823181,
+    "psnr_gauss": 28.41758719714404,
+    "psnr_median": 33.60282371953474,
+    "otsu": 114.0,
+    "iou": 0.9913644214162349,
+    "edge_recall_gray": 0.08233890214797136,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.07571762271073,
+    "psnr_gauss": 28.318642722724046,
+    "psnr_median": 33.64236514420179,
+    "otsu": 119.0,
+    "iou": 0.9897271622666519,
+    "edge_recall_gray": 0.2571428571428571,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.03328315020665,
+    "psnr_gauss": 28.20046688585046,
+    "psnr_median": 33.44678088026636,
+    "otsu": 115.0,
+    "iou": 0.9868700667880995,
+    "edge_recall_gray": 0.19014084507042253,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.227687097001162,
+    "psnr_gauss": 28.596853908619195,
+    "psnr_median": 33.73704246614495,
+    "otsu": 102.0,
+    "iou": 0.991874848411351,
+    "edge_recall_gray": 0.49099099099099097,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.06586526581355,
+    "psnr_gauss": 28.308966890587712,
+    "psnr_median": 33.63659652613771,
+    "otsu": 108.0,
+    "iou": 0.9915346576146173,
+    "edge_recall_gray": 0.3931818181818182,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 17.97615167920197,
+    "psnr_gauss": 28.286470223930728,
+    "psnr_median": 33.62117193231927,
+    "otsu": 109.0,
+    "iou": 0.9867922060938931,
+    "edge_recall_gray": 0.35102925243770317,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 17.83801309667917,
+    "psnr_gauss": 28.073215540317698,
+    "psnr_median": 33.618032959980745,
+    "otsu": 105.0,
+    "iou": 0.9884917175239756,
+    "edge_recall_gray": 0.6461661341853036,
+    "edge_recall_sat": 0.9988019169329073
+  },
+  {
+    "psnr_noisy": 17.90412232920842,
+    "psnr_gauss": 28.033490112654075,
+    "psnr_median": 33.52283642589887,
+    "otsu": 110.0,
+    "iou": 0.9880442138506654,
+    "edge_recall_gray": 0.8422297297297298,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 17.87097209743249,
+    "psnr_gauss": 28.129407785483135,
+    "psnr_median": 33.65819846989584,
+    "otsu": 115.0,
+    "iou": 0.9853280804238554,
+    "edge_recall_gray": 0.6886130599028603,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 17.73644111205279,
+    "psnr_gauss": 27.886413876021837,
+    "psnr_median": 33.50426035497492,
+    "otsu": 116.0,
+    "iou": 0.9905573955323796,
+    "edge_recall_gray": 0.8135326514555468,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.23701840952728,
+    "psnr_gauss": 28.51255198146342,
+    "psnr_median": 33.60093707700504,
+    "otsu": 111.0,
+    "iou": 0.985857784826857,
+    "edge_recall_gray": 0.16699410609037327,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.030493706891612,
+    "psnr_gauss": 28.210552212182215,
+    "psnr_median": 33.522112010856326,
+    "otsu": 112.0,
+    "iou": 0.9930001854255517,
+    "edge_recall_gray": 0.26348039215686275,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.215352860669668,
+    "psnr_gauss": 28.543765642949946,
+    "psnr_median": 33.71086614790605,
+    "otsu": 112.0,
+    "iou": 0.9942951073293367,
+    "edge_recall_gray": 0.2937720329024677,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 17.885045260524034,
+    "psnr_gauss": 28.052083840723053,
+    "psnr_median": 33.479328863998,
+    "otsu": 110.0,
+    "iou": 0.9873999659458539,
+    "edge_recall_gray": 0.7068965517241379,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.240328780079167,
+    "psnr_gauss": 28.582054842846276,
+    "psnr_median": 33.72157278429404,
+    "otsu": 116.0,
+    "iou": 0.9956777996070727,
+    "edge_recall_gray": 0.24514563106796117,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 17.98632007989666,
+    "psnr_gauss": 28.21960052891526,
+    "psnr_median": 33.58929687093527,
+    "otsu": 114.0,
+    "iou": 0.9918852246169826,
+    "edge_recall_gray": 0.34823529411764703,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 17.738980587907033,
+    "psnr_gauss": 27.890029616403822,
+    "psnr_median": 33.51909627278808,
+    "otsu": 110.0,
+    "iou": 0.9869206925228698,
+    "edge_recall_gray": 0.8771067415730337,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.090002882285287,
+    "psnr_gauss": 28.320113912899995,
+    "psnr_median": 33.55084741142932,
+    "otsu": 110.0,
+    "iou": 0.9911220378337773,
+    "edge_recall_gray": 0.48118668596237335,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.053595721295196,
+    "psnr_gauss": 28.40526570677199,
+    "psnr_median": 33.69028869329847,
+    "otsu": 110.0,
+    "iou": 0.9890574846804786,
+    "edge_recall_gray": 0.36239782016348776,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.24738287410389,
+    "psnr_gauss": 28.52808117126628,
+    "psnr_median": 33.58489680886041,
+    "otsu": 103.0,
+    "iou": 0.9877019089574156,
+    "edge_recall_gray": 0.43690851735015773,
+    "edge_recall_sat": 0.9996056782334385
+  },
+  {
+    "psnr_noisy": 17.73433474671835,
+    "psnr_gauss": 27.92782290989004,
+    "psnr_median": 33.68517950620331,
+    "otsu": 109.0,
+    "iou": 0.9937164192696476,
+    "edge_recall_gray": 0.655705996131528,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.039931178199726,
+    "psnr_gauss": 28.291391766907594,
+    "psnr_median": 33.73051630048106,
+    "otsu": 113.0,
+    "iou": 0.9968964272825694,
+    "edge_recall_gray": 0.6695464362850972,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 17.74534715934135,
+    "psnr_gauss": 27.890087172796395,
+    "psnr_median": 33.43285086567659,
+    "otsu": 118.0,
+    "iou": 0.9875932250644734,
+    "edge_recall_gray": 0.4206872613675807,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.232427644525693,
+    "psnr_gauss": 28.55985941882517,
+    "psnr_median": 33.682322852627514,
+    "otsu": 107.0,
+    "iou": 0.9870483980913429,
+    "edge_recall_gray": 0.0,
+    "edge_recall_sat": 0.9982035928143712
+  },
+  {
+    "psnr_noisy": 18.19748288262324,
+    "psnr_gauss": 28.544769554480517,
+    "psnr_median": 33.71306595823069,
+    "otsu": 111.0,
+    "iou": 0.9923550251724781,
+    "edge_recall_gray": 0.6666666666666666,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.036179074014576,
+    "psnr_gauss": 28.23931458636406,
+    "psnr_median": 33.51441543261531,
+    "otsu": 112.0,
+    "iou": 0.9890414665494148,
+    "edge_recall_gray": 0.3491185620463187,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 17.89800868105256,
+    "psnr_gauss": 28.118436912757975,
+    "psnr_median": 33.56256856638005,
+    "otsu": 112.0,
+    "iou": 0.9841811767383635,
+    "edge_recall_gray": 0.662795891022778,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.18773029383341,
+    "psnr_gauss": 28.525012942938524,
+    "psnr_median": 33.709311297193295,
+    "otsu": 104.0,
+    "iou": 0.992988177741541,
+    "edge_recall_gray": 0.7271872060206962,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.188619897389614,
+    "psnr_gauss": 28.487440394766395,
+    "psnr_median": 33.59888211915439,
+    "otsu": 111.0,
+    "iou": 0.9871978810285841,
+    "edge_recall_gray": 0.5127681307456589,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 17.82805919574214,
+    "psnr_gauss": 28.001591675410697,
+    "psnr_median": 33.50868932699685,
+    "otsu": 111.0,
+    "iou": 0.9912348238081137,
+    "edge_recall_gray": 0.7430167597765364,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 17.993427442293655,
+    "psnr_gauss": 28.266836183134778,
+    "psnr_median": 33.62769143590551,
+    "otsu": 115.0,
+    "iou": 0.9892436205515506,
+    "edge_recall_gray": 0.48428343100692595,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 17.851749072021907,
+    "psnr_gauss": 28.012109963402402,
+    "psnr_median": 33.54987902249805,
+    "otsu": 111.0,
+    "iou": 0.9892956540355384,
+    "edge_recall_gray": 0.6966082743197913,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.080712565015272,
+    "psnr_gauss": 28.431543178051957,
+    "psnr_median": 33.63676412211652,
+    "otsu": 112.0,
+    "iou": 0.9834786002341616,
+    "edge_recall_gray": 0.43505039193729006,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.16413704171313,
+    "psnr_gauss": 28.418413821576426,
+    "psnr_median": 33.49631924902666,
+    "otsu": 108.0,
+    "iou": 0.9808487486398259,
+    "edge_recall_gray": 0.4961954345214257,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 18.16022646830549,
+    "psnr_gauss": 28.559809170448002,
+    "psnr_median": 33.797872004679675,
+    "otsu": 99.0,
+    "iou": 0.9926470588235294,
+    "edge_recall_gray": 0.28716216216216217,
+    "edge_recall_sat": 1.0
+  },
+  {
+    "psnr_noisy": 17.80295625540539,
+    "psnr_gauss": 28.021893456030014,
+    "psnr_median": 33.63999977429932,
+    "otsu": 111.0,
+    "iou": 0.9823284823284824,
+    "edge_recall_gray": 0.54638515674984,
+    "edge_recall_sat": 1.0
+  }
+]

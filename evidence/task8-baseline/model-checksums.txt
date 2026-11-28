@@ -1,0 +1,2 @@
+270d1db86fb182579a46d433036de3cc6c525a1c9b5212086a1a3ee11470a152  models/shape_cnn.pt
+340c9b66c4d09e7807f3b4403ea5a3d558dcc77e1ce6972f86bed4c39d95cbe4  models/shape_cnn.onnx

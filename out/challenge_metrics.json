@@ -1,0 +1,12 @@
+{
+  "scenes": 40,
+  "gt": 189,
+  "pred": 189,
+  "tp": 189,
+  "precision": 1.0,
+  "recall": 1.0,
+  "shape_acc": 0.6772,
+  "colour_acc": 1.0,
+  "p50_ms": 66.94,
+  "p95_ms": 128.84
+}

@@ -1,0 +1,10 @@
+{
+  "kp_template": 413,
+  "kp_scene": 2529,
+  "good_matches": 193,
+  "inliers": 187,
+  "mean_corner_error_px": 0.018,
+  "rotated_inliers": 173,
+  "rotated_mean_corner_error_px": 0.018,
+  "rectified_psnr_db": 20.56
+}

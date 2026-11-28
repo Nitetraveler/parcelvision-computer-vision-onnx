@@ -1,0 +1,2092 @@
+[
+  {
+    "file": "scene_000.png",
+    "objects": [
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          258,
+          286,
+          37,
+          38
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          39,
+          337,
+          49,
+          49
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          513,
+          123,
+          45,
+          45
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          21,
+          413,
+          34,
+          39
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          134,
+          227,
+          77,
+          71
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          194,
+          124,
+          67,
+          71
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_001.png",
+    "objects": [
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          111,
+          104,
+          57,
+          49
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          375,
+          244,
+          79,
+          79
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "green",
+        "bbox": [
+          224,
+          296,
+          72,
+          65
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          49,
+          319,
+          77,
+          77
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          490,
+          32,
+          57,
+          57
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          417,
+          82,
+          55,
+          55
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_002.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          481,
+          249,
+          41,
+          41
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          346,
+          178,
+          65,
+          65
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          148,
+          119,
+          85,
+          85
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_003.png",
+    "objects": [
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          536,
+          119,
+          55,
+          49
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          146,
+          321,
+          54,
+          59
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          22,
+          94,
+          67,
+          67
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          238,
+          337,
+          40,
+          42
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_004.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          536,
+          75,
+          75,
+          75
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          562,
+          229,
+          44,
+          45
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          467,
+          204,
+          53,
+          53
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          318,
+          267,
+          71,
+          71
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          397,
+          14,
+          73,
+          73
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_005.png",
+    "objects": [
+      {
+        "shape": "triangle",
+        "colour": "green",
+        "bbox": [
+          98,
+          25,
+          58,
+          61
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          446,
+          190,
+          37,
+          41
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          117,
+          247,
+          83,
+          83
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          379,
+          385,
+          47,
+          47
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_006.png",
+    "objects": [
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          214,
+          51,
+          51,
+          51
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          186,
+          177,
+          67,
+          62
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          326,
+          329,
+          72,
+          71
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          457,
+          116,
+          61,
+          62
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          46,
+          42,
+          43,
+          43
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          146,
+          330,
+          83,
+          83
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_007.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          532,
+          341,
+          57,
+          57
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          282,
+          12,
+          49,
+          49
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          471,
+          273,
+          53,
+          53
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          21,
+          38,
+          65,
+          65
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_008.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          91,
+          360,
+          69,
+          69
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          424,
+          380,
+          85,
+          85
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "green",
+        "bbox": [
+          234,
+          135,
+          50,
+          52
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          316,
+          176,
+          74,
+          68
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_009.png",
+    "objects": [
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          419,
+          70,
+          44,
+          44
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          217,
+          348,
+          46,
+          46
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          120,
+          115,
+          61,
+          61
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          528,
+          333,
+          81,
+          81
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_010.png",
+    "objects": [
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          223,
+          235,
+          66,
+          62
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          320,
+          243,
+          47,
+          47
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          401,
+          135,
+          65,
+          65
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          180,
+          88,
+          79,
+          79
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "green",
+        "bbox": [
+          520,
+          225,
+          61,
+          58
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_011.png",
+    "objects": [
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          163,
+          240,
+          69,
+          66
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          544,
+          161,
+          38,
+          42
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          346,
+          293,
+          79,
+          79
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          147,
+          88,
+          58,
+          58
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          75,
+          156,
+          57,
+          57
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          147,
+          395,
+          71,
+          71
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_012.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          215,
+          94,
+          33,
+          33
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "green",
+        "bbox": [
+          486,
+          193,
+          62,
+          67
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          17,
+          373,
+          62,
+          63
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          544,
+          297,
+          77,
+          68
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_013.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          101,
+          49,
+          55,
+          55
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          560,
+          198,
+          59,
+          59
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          280,
+          120,
+          65,
+          65
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          93,
+          278,
+          58,
+          61
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          363,
+          310,
+          81,
+          81
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_014.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          537,
+          348,
+          69,
+          69
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          199,
+          427,
+          40,
+          38
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          81,
+          327,
+          49,
+          47
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          457,
+          163,
+          57,
+          57
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          149,
+          177,
+          43,
+          43
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_015.png",
+    "objects": [
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          44,
+          10,
+          51,
+          51
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          232,
+          346,
+          69,
+          69
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          100,
+          267,
+          83,
+          83
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          508,
+          309,
+          85,
+          85
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          380,
+          32,
+          57,
+          57
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          115,
+          62,
+          65,
+          65
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_016.png",
+    "objects": [
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          347,
+          127,
+          63,
+          63
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          197,
+          69,
+          68,
+          76
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          524,
+          20,
+          79,
+          79
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_017.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          124,
+          256,
+          55,
+          55
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          329,
+          340,
+          77,
+          77
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          473,
+          353,
+          63,
+          63
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          464,
+          234,
+          43,
+          43
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          121,
+          34,
+          39,
+          39
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          525,
+          162,
+          43,
+          43
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_018.png",
+    "objects": [
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          107,
+          376,
+          81,
+          81
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          266,
+          368,
+          75,
+          75
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          157,
+          222,
+          51,
+          51
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_019.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          391,
+          197,
+          67,
+          67
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          176,
+          192,
+          89,
+          89
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          301,
+          411,
+          45,
+          45
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          67,
+          289,
+          77,
+          77
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          484,
+          220,
+          44,
+          42
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_020.png",
+    "objects": [
+      {
+        "shape": "triangle",
+        "colour": "green",
+        "bbox": [
+          126,
+          380,
+          45,
+          47
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          318,
+          316,
+          89,
+          89
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          232,
+          324,
+          39,
+          39
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          173,
+          119,
+          43,
+          43
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "green",
+        "bbox": [
+          412,
+          144,
+          74,
+          68
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          531,
+          130,
+          69,
+          69
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_021.png",
+    "objects": [
+      {
+        "shape": "triangle",
+        "colour": "green",
+        "bbox": [
+          255,
+          86,
+          41,
+          42
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          527,
+          296,
+          43,
+          43
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          22,
+          164,
+          75,
+          75
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          471,
+          358,
+          47,
+          45
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          78,
+          248,
+          59,
+          59
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          72,
+          44,
+          83,
+          83
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_022.png",
+    "objects": [
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          190,
+          383,
+          67,
+          67
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          333,
+          391,
+          63,
+          70
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          485,
+          214,
+          52,
+          50
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_023.png",
+    "objects": [
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          43,
+          377,
+          59,
+          62
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          445,
+          34,
+          57,
+          57
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          409,
+          180,
+          75,
+          75
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          483,
+          400,
+          39,
+          39
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          286,
+          103,
+          43,
+          43
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          554,
+          213,
+          46,
+          42
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_024.png",
+    "objects": [
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          379,
+          157,
+          83,
+          83
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          122,
+          154,
+          51,
+          51
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          413,
+          296,
+          43,
+          43
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          144,
+          276,
+          39,
+          39
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          143,
+          97,
+          45,
+          45
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_025.png",
+    "objects": [
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          468,
+          302,
+          75,
+          75
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          541,
+          64,
+          77,
+          77
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          116,
+          162,
+          81,
+          81
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_026.png",
+    "objects": [
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          346,
+          214,
+          87,
+          87
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          532,
+          256,
+          39,
+          40
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "green",
+        "bbox": [
+          81,
+          138,
+          59,
+          56
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          309,
+          97,
+          60,
+          53
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          111,
+          69,
+          47,
+          47
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          86,
+          312,
+          75,
+          75
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_027.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          341,
+          351,
+          77,
+          77
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          212,
+          230,
+          42,
+          39
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          543,
+          17,
+          43,
+          47
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          488,
+          199,
+          49,
+          46
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_028.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          241,
+          29,
+          83,
+          83
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          25,
+          58,
+          63,
+          63
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          166,
+          134,
+          73,
+          73
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_029.png",
+    "objects": [
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          559,
+          407,
+          36,
+          37
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          468,
+          120,
+          79,
+          79
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          510,
+          215,
+          71,
+          71
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          100,
+          83,
+          61,
+          61
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          402,
+          49,
+          68,
+          68
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "green",
+        "bbox": [
+          398,
+          143,
+          49,
+          46
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_030.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          109,
+          364,
+          39,
+          39
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          134,
+          204,
+          65,
+          65
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          274,
+          425,
+          39,
+          35
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          432,
+          45,
+          55,
+          55
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          342,
+          167,
+          45,
+          45
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "green",
+        "bbox": [
+          243,
+          272,
+          37,
+          43
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_031.png",
+    "objects": [
+      {
+        "shape": "triangle",
+        "colour": "green",
+        "bbox": [
+          15,
+          118,
+          73,
+          76
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          119,
+          342,
+          67,
+          67
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          293,
+          229,
+          53,
+          53
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          236,
+          136,
+          73,
+          73
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_032.png",
+    "objects": [
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          492,
+          117,
+          33,
+          35
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          255,
+          242,
+          45,
+          45
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          319,
+          304,
+          67,
+          67
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          556,
+          42,
+          41,
+          41
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          134,
+          334,
+          59,
+          59
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_033.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          166,
+          402,
+          49,
+          49
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          338,
+          12,
+          85,
+          85
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          464,
+          84,
+          67,
+          59
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          447,
+          203,
+          53,
+          53
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          39,
+          144,
+          87,
+          87
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_034.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          204,
+          187,
+          71,
+          71
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          412,
+          374,
+          57,
+          57
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "green",
+        "bbox": [
+          84,
+          118,
+          54,
+          60
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          285,
+          267,
+          51,
+          51
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_035.png",
+    "objects": [
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          363,
+          96,
+          44,
+          40
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          253,
+          380,
+          59,
+          59
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          468,
+          106,
+          71,
+          71
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "red",
+        "bbox": [
+          442,
+          235,
+          49,
+          49
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          294,
+          239,
+          63,
+          63
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          90,
+          195,
+          54,
+          52
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_036.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          558,
+          305,
+          51,
+          51
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "green",
+        "bbox": [
+          267,
+          59,
+          61,
+          62
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          69,
+          290,
+          75,
+          75
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "green",
+        "bbox": [
+          19,
+          261,
+          39,
+          34
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_037.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          264,
+          119,
+          43,
+          43
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          157,
+          353,
+          62,
+          61
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "green",
+        "bbox": [
+          67,
+          403,
+          39,
+          41
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          461,
+          78,
+          79,
+          79
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          142,
+          134,
+          41,
+          46
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          386,
+          286,
+          47,
+          47
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_038.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "blue",
+        "bbox": [
+          471,
+          189,
+          31,
+          31
+        ]
+      },
+      {
+        "shape": "square",
+        "colour": "red",
+        "bbox": [
+          32,
+          342,
+          75,
+          75
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "green",
+        "bbox": [
+          242,
+          326,
+          43,
+          43
+        ]
+      }
+    ]
+  },
+  {
+    "file": "scene_039.png",
+    "objects": [
+      {
+        "shape": "square",
+        "colour": "green",
+        "bbox": [
+          74,
+          185,
+          51,
+          51
+        ]
+      },
+      {
+        "shape": "circle",
+        "colour": "blue",
+        "bbox": [
+          14,
+          116,
+          43,
+          43
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "red",
+        "bbox": [
+          526,
+          167,
+          57,
+          56
+        ]
+      },
+      {
+        "shape": "triangle",
+        "colour": "blue",
+        "bbox": [
+          119,
+          405,
+          48,
+          44
+        ]
+      }
+    ]
+  }
+]

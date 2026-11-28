@@ -1,0 +1,14 @@
+========== TASK 1 DATASET COUNT RECHECK ==========
+PASS: Dataset counts verified
+
+========== TASK 4 HOMOGRAPHY ==========
+{
+  "kp_template": 413,
+  "kp_scene": 2529,
+  "good_matches": 193,
+  "inliers": 187,
+  "mean_corner_error_px": 2.195,
+  "rotated_inliers": 173,
+  "rotated_mean_corner_error_px": 3.835,
+  "rectified_psnr_db": 15.13
+}false

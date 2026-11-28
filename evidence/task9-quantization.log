@@ -1,0 +1,16 @@
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+PASS: Quantised ONNX model checker
+{
+  "method": "dynamic INT8 MatMul/Gemm",
+  "samples": 450,
+  "fp32_bytes": 2196278,
+  "int8_bytes": 625528,
+  "size_reduction_pct": 71.52,
+  "fp32_accuracy": 1.0,
+  "int8_accuracy": 1.0,
+  "prediction_agreement": 1.0,
+  "accuracy_drop_pp": 0.0,
+  "fp32_ms": 0.999,
+  "int8_ms": 0.928,
+  "speedup": 1.077
+}

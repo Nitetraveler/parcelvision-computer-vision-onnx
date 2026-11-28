@@ -1,0 +1,86 @@
+[
+  {
+    "object_size_px": 28,
+    "samples": 189,
+    "correct": 189,
+    "shape_acc": 1.0,
+    "confusions": {
+      "triangle->triangle": 64,
+      "circle->circle": 58,
+      "square->square": 67
+    }
+  },
+  {
+    "object_size_px": 32,
+    "samples": 189,
+    "correct": 189,
+    "shape_acc": 1.0,
+    "confusions": {
+      "triangle->triangle": 64,
+      "circle->circle": 58,
+      "square->square": 67
+    }
+  },
+  {
+    "object_size_px": 36,
+    "samples": 189,
+    "correct": 189,
+    "shape_acc": 1.0,
+    "confusions": {
+      "triangle->triangle": 64,
+      "circle->circle": 58,
+      "square->square": 67
+    }
+  },
+  {
+    "object_size_px": 40,
+    "samples": 189,
+    "correct": 187,
+    "shape_acc": 0.9894,
+    "confusions": {
+      "triangle->triangle": 64,
+      "circle->circle": 58,
+      "square->square": 65,
+      "square->circle": 2
+    }
+  },
+  {
+    "object_size_px": 44,
+    "samples": 189,
+    "correct": 168,
+    "shape_acc": 0.8889,
+    "confusions": {
+      "triangle->triangle": 62,
+      "circle->circle": 58,
+      "square->square": 48,
+      "square->circle": 19,
+      "triangle->square": 2
+    }
+  },
+  {
+    "object_size_px": 48,
+    "samples": 189,
+    "correct": 150,
+    "shape_acc": 0.7937,
+    "confusions": {
+      "triangle->triangle": 54,
+      "circle->circle": 58,
+      "square->square": 38,
+      "square->circle": 29,
+      "triangle->square": 10
+    }
+  },
+  {
+    "object_size_px": 52,
+    "samples": 189,
+    "correct": 124,
+    "shape_acc": 0.6561,
+    "confusions": {
+      "triangle->triangle": 44,
+      "circle->circle": 58,
+      "square->circle": 45,
+      "triangle->square": 20,
+      "square->square": 22
+    }
+  }
+]

@@ -1,0 +1,81 @@
+========== CHALLENGE METRICS ==========
+{
+  "scenes": 40,
+  "gt": 189,
+  "pred": 189,
+  "tp": 189,
+  "precision": 1.0,
+  "recall": 1.0,
+  "shape_acc": 0.6772,
+  "colour_acc": 1.0,
+  "p50_ms": 66.94,
+  "p95_ms": 128.84
+}
+========== QUANTISATION METRICS ==========
+{
+  "method": "dynamic INT8 MatMul/Gemm",
+  "samples": 450,
+  "fp32_bytes": 2196278,
+  "int8_bytes": 625528,
+  "size_reduction_pct": 71.52,
+  "fp32_accuracy": 1.0,
+  "int8_accuracy": 1.0,
+  "prediction_agreement": 1.0,
+  "accuracy_drop_pp": 0.0,
+  "fp32_ms": 0.999,
+  "int8_ms": 0.928,
+  "speedup": 1.077
+}
+========== API REGRESSION METRICS ==========
+{
+  "requests": 450,
+  "api_accuracy": 1.0,
+  "p50_ms": 6.54,
+  "p95_ms": 13.35
+}
+========== HYBRID SHAPE ERROR COUNT ==========
+61
+
+========== API HEALTH ==========
+{
+  "status": "ok",
+  "model": "shape_cnn.onnx",
+  "classes": [
+    "circle",
+    "square",
+    "triangle"
+  ]
+}
+
+========== CONTAINER STATUS ==========
+CONTAINER ID   IMAGE           COMMAND                  CREATED              STATUS                        PORTS                      NAMES
+e8ab35f89e3d   shape-api:1.1   "uvicorn main:app --…"   About a minute ago   Up About a minute (healthy)   127.0.0.1:8000->8000/tcp   shape-api
+
+========== MODEL ARTIFACTS ==========
+total 4.8M
+-rw-rw-r-- 1 ubuntu ubuntu   40 Nov 28 18:25 classes.json
+-rw-rw-r-- 1 ubuntu ubuntu 2.1M Nov 28 18:27 shape_cnn.onnx
+-rw-rw-r-- 1 ubuntu ubuntu 2.1M Nov 28 18:25 shape_cnn.pt
+-rw-rw-r-- 1 ubuntu ubuntu 611K Nov 28 18:34 shape_cnn_int8.onnx
+
+========== REQUIRED DELIVERABLES ==========
+PASS: app/hybrid.py
+PASS: app/segmentation.py
+PASS: app/shape_rules.py
+PASS: challenge_eval.py
+PASS: task9_quantize.py
+PASS: out/challenge_metrics.json
+PASS: out/challenge_predictions.json
+PASS: out/challenge_scene000.png
+PASS: out/task9_quantization_metrics.json
+PASS: models/shape_cnn_int8.onnx
+PASS: docs/challenge-and-quantisation.md
+
+========== RESOURCE AVAILABILITY ==========
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       1.6Gi       547Mi        14Mi       5.8Gi       6.0Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1   29G   13G   16G  44% /
+
+PASS: CHALLENGE AND OPTIONAL DELIVERABLES VERIFIED

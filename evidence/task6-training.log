@@ -1,0 +1,85 @@
+Classes: ['circle', 'square', 'triangle']
+Training samples: 1800
+Validation samples: 450
+Trainable parameters: 548387
+CPU threads: 2
+Epoch 1/6 loss=1.0111 train_acc=0.4533 val_acc=0.5044 time=12.7s
+Epoch 2/6 loss=0.9092 train_acc=0.5339 val_acc=0.5289 time=12.8s
+Epoch 3/6 loss=0.8873 train_acc=0.5400 val_acc=0.5511 time=12.9s
+Epoch 4/6 loss=0.8529 train_acc=0.5450 val_acc=0.5733 time=12.6s
+Epoch 5/6 loss=0.7914 train_acc=0.5944 val_acc=0.6600 time=12.8s
+Epoch 6/6 loss=0.6753 train_acc=0.6761 val_acc=0.7622 time=12.7s
+Confusion matrix:
+[[117  32   1]
+ [ 28  85  37]
+ [  0   9 141]]
+              precision    recall  f1-score   support
+
+      circle       0.81      0.78      0.79       150
+      square       0.67      0.57      0.62       150
+    triangle       0.79      0.94      0.86       150
+
+    accuracy                           0.76       450
+   macro avg       0.76      0.76      0.76       450
+weighted avg       0.76      0.76      0.76       450
+
+{
+  "n_params": 548387,
+  "val_acc": 0.7622,
+  "confusion_matrix": [
+    [
+      117,
+      32,
+      1
+    ],
+    [
+      28,
+      85,
+      37
+    ],
+    [
+      0,
+      9,
+      141
+    ]
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.011124,
+      "train_acc": 0.4533,
+      "val_acc": 0.5044
+    },
+    {
+      "epoch": 2,
+      "loss": 0.909241,
+      "train_acc": 0.5339,
+      "val_acc": 0.5289
+    },
+    {
+      "epoch": 3,
+      "loss": 0.88728,
+      "train_acc": 0.54,
+      "val_acc": 0.5511
+    },
+    {
+      "epoch": 4,
+      "loss": 0.85294,
+      "train_acc": 0.545,
+      "val_acc": 0.5733
+    },
+    {
+      "epoch": 5,
+      "loss": 0.791378,
+      "train_acc": 0.5944,
+      "val_acc": 0.66
+    },
+    {
+      "epoch": 6,
+      "loss": 0.675348,
+      "train_acc": 0.6761,
+      "val_acc": 0.7622
+    }
+  ]
+}
+Total training time: 78.2s

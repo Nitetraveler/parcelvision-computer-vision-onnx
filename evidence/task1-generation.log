@@ -1,0 +1,2 @@
+classification crops: train=1800 val=450 samples=9
+scenes: 40 (clean/noisy/masks), annotated objects: 189

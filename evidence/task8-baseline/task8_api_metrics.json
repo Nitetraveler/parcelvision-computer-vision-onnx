@@ -1,0 +1,6 @@
+{
+  "requests": 450,
+  "api_accuracy": 1.0,
+  "p50_ms": 7.31,
+  "p95_ms": 20.44
+}

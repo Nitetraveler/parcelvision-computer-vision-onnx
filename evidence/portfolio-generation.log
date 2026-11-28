@@ -1,0 +1,30 @@
+Matplotlib is building the font cache; this may take a moment.
+CREATED: portfolio/charts/01-dataset-shapes.png
+CREATED: portfolio/charts/02-dataset-colours.png
+CREATED: portfolio/charts/03-denoising-psnr.png
+CREATED: portfolio/charts/04-edge-recall.png
+CREATED: portfolio/charts/05-detector-comparison.png
+CREATED: portfolio/charts/06-homography-improvement.png
+CREATED: portfolio/charts/07-tracking-throughput.png
+CREATED: portfolio/charts/08-cnn-learning-curves.png
+CREATED: portfolio/charts/09-cnn-training-loss.png
+CREATED: portfolio/charts/10-cnn-accuracy-improvement.png
+CREATED: portfolio/charts/11-confusion-baseline.png
+CREATED: portfolio/charts/12-confusion-final.png
+CREATED: portfolio/charts/13-pretrained-detector-latency.png
+CREATED: portfolio/charts/14-onnx-speedup.png
+CREATED: portfolio/charts/15-api-latency.png
+CREATED: portfolio/charts/16-quantization-storage.png
+CREATED: portfolio/charts/17-quantization-latency.png
+CREATED: portfolio/charts/18-hybrid-scale-experiment.png
+CREATED: portfolio/visuals/01-segmentation-pipeline.png
+CREATED: portfolio/visuals/02-classical-detection.png
+CREATED: portfolio/visuals/03-homography-rectification.png
+CREATED: portfolio/visuals/04-pretrained-detections.png
+CREATED: portfolio/visuals/05-hybrid-comparison.png
+CREATED: portfolio/visuals/06-classification-samples.png
+CREATED: portfolio/visuals/07-motion-foreground.png
+CREATED: portfolio/architecture/01-system-architecture.png
+CREATED: portfolio/architecture/02-cnn-architecture.png
+CREATED: portfolio/architecture/03-hybrid-detection.png
+PASS: Portfolio graphics generation complete

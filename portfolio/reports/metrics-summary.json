@@ -1,0 +1,346 @@
+{
+  "author": "Tariq Hussain",
+  "project": "ParcelVision",
+  "dataset": {
+    "scenes": 40,
+    "objects": 189,
+    "by_shape": {
+      "triangle": 64,
+      "square": 67,
+      "circle": 58
+    },
+    "by_colour": {
+      "red": 70,
+      "blue": 58,
+      "green": 61
+    },
+    "mean_bbox_wh": [
+      59.2,
+      59.0
+    ],
+    "foreground_ratio": 0.0359
+  },
+  "segmentation": {
+    "scenes": 40,
+    "psnr_noisy": 18.0311,
+    "psnr_gauss": 28.2842,
+    "psnr_median": 33.61,
+    "mean_otsu": 110.725,
+    "mean_iou": 0.9893,
+    "min_iou": 0.9808,
+    "edge_recall_gray": 0.4646,
+    "edge_recall_sat": 0.9999
+  },
+  "classical_clean": {
+    "set": "clean",
+    "scenes": 40,
+    "gt": 189,
+    "pred": 189,
+    "tp": 189,
+    "precision": 1.0,
+    "recall": 1.0,
+    "shape_acc": 1.0,
+    "colour_acc": 1.0,
+    "ms_per_image": 31.82
+  },
+  "classical_noisy": {
+    "set": "noisy",
+    "scenes": 40,
+    "gt": 189,
+    "pred": 189,
+    "tp": 189,
+    "precision": 1.0,
+    "recall": 1.0,
+    "shape_acc": 1.0,
+    "colour_acc": 1.0,
+    "ms_per_image": 26.12
+  },
+  "homography": {
+    "kp_template": 413,
+    "kp_scene": 2529,
+    "good_matches": 193,
+    "inliers": 187,
+    "mean_corner_error_px": 0.018,
+    "rotated_inliers": 173,
+    "rotated_mean_corner_error_px": 0.018,
+    "rectified_psnr_db": 20.56
+  },
+  "tracking": {
+    "frames": 240,
+    "counted": 5,
+    "ground_truth": 5,
+    "tracks_created": 5,
+    "processing_fps": 249.5
+  },
+  "cnn": {
+    "n_params": 548387,
+    "val_acc": 1.0,
+    "confusion_matrix": [
+      [
+        150,
+        0,
+        0
+      ],
+      [
+        0,
+        150,
+        0
+      ],
+      [
+        0,
+        0,
+        150
+      ]
+    ],
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 1.011124,
+        "train_acc": 0.4533,
+        "val_acc": 0.5044
+      },
+      {
+        "epoch": 2,
+        "loss": 0.909241,
+        "train_acc": 0.5339,
+        "val_acc": 0.5289
+      },
+      {
+        "epoch": 3,
+        "loss": 0.88728,
+        "train_acc": 0.54,
+        "val_acc": 0.5511
+      },
+      {
+        "epoch": 4,
+        "loss": 0.85294,
+        "train_acc": 0.545,
+        "val_acc": 0.5733
+      },
+      {
+        "epoch": 5,
+        "loss": 0.791378,
+        "train_acc": 0.5944,
+        "val_acc": 0.66
+      },
+      {
+        "epoch": 6,
+        "loss": 0.675348,
+        "train_acc": 0.6761,
+        "val_acc": 0.7622
+      },
+      {
+        "epoch": 7,
+        "loss": 0.513419,
+        "train_acc": 0.7967,
+        "val_acc": 0.92
+      },
+      {
+        "epoch": 8,
+        "loss": 0.309325,
+        "train_acc": 0.8883,
+        "val_acc": 0.9356
+      },
+      {
+        "epoch": 9,
+        "loss": 0.179634,
+        "train_acc": 0.9433,
+        "val_acc": 0.9933
+      },
+      {
+        "epoch": 10,
+        "loss": 0.095104,
+        "train_acc": 0.9756,
+        "val_acc": 0.9867
+      },
+      {
+        "epoch": 11,
+        "loss": 0.056873,
+        "train_acc": 0.9856,
+        "val_acc": 1.0
+      },
+      {
+        "epoch": 12,
+        "loss": 0.057752,
+        "train_acc": 0.9844,
+        "val_acc": 0.9933
+      },
+      {
+        "epoch": 13,
+        "loss": 0.04409,
+        "train_acc": 0.9911,
+        "val_acc": 0.9978
+      },
+      {
+        "epoch": 14,
+        "loss": 0.03107,
+        "train_acc": 0.9922,
+        "val_acc": 1.0
+      },
+      {
+        "epoch": 15,
+        "loss": 0.023306,
+        "train_acc": 0.995,
+        "val_acc": 1.0
+      },
+      {
+        "epoch": 16,
+        "loss": 0.017118,
+        "train_acc": 0.9972,
+        "val_acc": 1.0
+      },
+      {
+        "epoch": 17,
+        "loss": 0.014599,
+        "train_acc": 0.9944,
+        "val_acc": 1.0
+      },
+      {
+        "epoch": 18,
+        "loss": 0.018905,
+        "train_acc": 0.9961,
+        "val_acc": 1.0
+      },
+      {
+        "epoch": 19,
+        "loss": 0.020168,
+        "train_acc": 0.9956,
+        "val_acc": 1.0
+      },
+      {
+        "epoch": 20,
+        "loss": 0.019277,
+        "train_acc": 0.9928,
+        "val_acc": 0.9978
+      },
+      {
+        "epoch": 21,
+        "loss": 0.038535,
+        "train_acc": 0.9839,
+        "val_acc": 1.0
+      },
+      {
+        "epoch": 22,
+        "loss": 0.012293,
+        "train_acc": 0.9983,
+        "val_acc": 1.0
+      },
+      {
+        "epoch": 23,
+        "loss": 0.004792,
+        "train_acc": 1.0,
+        "val_acc": 1.0
+      },
+      {
+        "epoch": 24,
+        "loss": 0.005034,
+        "train_acc": 0.9994,
+        "val_acc": 1.0
+      }
+    ]
+  },
+  "pretrained_detection": {
+    "images": {
+      "astronaut": [
+        {
+          "label": "person",
+          "score": 0.998,
+          "box": [
+            20.8,
+            20.2,
+            362.1,
+            499.0
+          ]
+        }
+      ],
+      "chelsea": [
+        {
+          "label": "cat",
+          "score": 0.994,
+          "box": [
+            1.2,
+            6.4,
+            407.1,
+            294.7
+          ]
+        },
+        {
+          "label": "carrot",
+          "score": 0.614,
+          "box": [
+            241.4,
+            227.7,
+            289.0,
+            265.1
+          ]
+        }
+      ],
+      "coffee": [
+        {
+          "label": "cup",
+          "score": 0.995,
+          "box": [
+            163.6,
+            18.7,
+            420.6,
+            310.9
+          ]
+        },
+        {
+          "label": "dining table",
+          "score": 0.969,
+          "box": [
+            9.3,
+            0.0,
+            595.5,
+            395.1
+          ]
+        }
+      ]
+    },
+    "latency_ms": {
+      "astronaut": 1601.6,
+      "chelsea": 1456.8,
+      "coffee": 1508.9
+    },
+    "nms_match": true
+  },
+  "onnx": {
+    "max_abs_diff": 1.4930963516235352e-05,
+    "argmax_agreement": 1.0,
+    "torch_ms": 2.131,
+    "ort_ms": 0.845
+  },
+  "api": {
+    "requests": 450,
+    "api_accuracy": 1.0,
+    "p50_ms": 6.54,
+    "p95_ms": 13.35
+  },
+  "challenge": {
+    "scenes": 40,
+    "gt": 189,
+    "pred": 189,
+    "tp": 189,
+    "precision": 1.0,
+    "recall": 1.0,
+    "shape_acc": 0.6772,
+    "colour_acc": 1.0,
+    "p50_ms": 66.94,
+    "p95_ms": 128.84
+  },
+  "quantization": {
+    "method": "dynamic INT8 MatMul/Gemm",
+    "samples": 450,
+    "fp32_bytes": 2196278,
+    "int8_bytes": 625528,
+    "size_reduction_pct": 71.52,
+    "fp32_accuracy": 1.0,
+    "int8_accuracy": 1.0,
+    "prediction_agreement": 1.0,
+    "accuracy_drop_pp": 0.0,
+    "fp32_ms": 0.999,
+    "int8_ms": 0.928,
+    "speedup": 1.077
+  }
+}

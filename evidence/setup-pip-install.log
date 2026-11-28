@@ -1,0 +1,5 @@
+Looking in indexes: https://pypi.org/simple, https://download.pytorch.org/whl/cpu
+Collecting torch==2.2.2+cpu (from -r requirements.txt (line 2))
+  WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='download-r2.pytorch.org', port=443): Read timed out. (read timeout=60.0)")': /whl/cpu/torch-2.2.2%2Bcpu-cp312-cp312-linux_x86_64.whl
+  WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='download-r2.pytorch.org', port=443): Read timed out. (read timeout=60.0)")': /whl/cpu/torch-2.2.2%2Bcpu-cp312-cp312-linux_x86_64.whl
+  WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='download-r2.pytorch.org', port=443): Read timed out. (read timeout=60.0)")': /whl/cpu/torch-2.2.2%2Bcpu-cp312-cp312-linux_x86_64.whl

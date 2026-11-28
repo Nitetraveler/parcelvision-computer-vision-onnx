@@ -1,0 +1,13 @@
+PASS: Centroid tracker self-test
+frame=65 counted=1
+frame=86 counted=2
+frame=94 counted=3
+frame=109 counted=4
+frame=140 counted=5
+{
+  "frames": 240,
+  "counted": 5,
+  "ground_truth": 5,
+  "tracks_created": 5,
+  "processing_fps": 249.5
+}

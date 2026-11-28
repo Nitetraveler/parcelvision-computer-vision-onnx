@@ -1,0 +1,11 @@
+python       3.12.3
+numpy        1.26.4
+opencv       4.9.0
+torch        2.2.2+cpu | cuda available: False
+torchvision  0.17.2+cpu
+onnx         1.16.0
+onnxruntime  1.17.3
+scikit-image 0.22.0
+scikit-learn 1.4.2
+requests     2.31.0
+PASS: All exact toolchain versions verified

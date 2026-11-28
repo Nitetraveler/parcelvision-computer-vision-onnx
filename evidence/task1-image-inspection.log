@@ -1,0 +1,11 @@
+file: scene_000.png
+shape (H, W, C): (480, 640, 3) dtype: uint8
+value range: 5 - 228
+per-channel mean (B, G, R): [82.9, 81.3, 84.1]
+triangle red   bbox=[258, 286, 37, 38] BGR=[35, 27, 219] RGB=[219, 27, 35] HSV=[179, 224, 219] GRAY=85
+square   red   bbox=[39, 337, 49, 49] BGR=[38, 28, 192] RGB=[192, 28, 38] HSV=[178, 218, 192] GRAY=78
+circle   red   bbox=[513, 123, 45, 45] BGR=[40, 31, 203] RGB=[203, 31, 40] HSV=[178, 216, 203] GRAY=83
+triangle blue  bbox=[21, 413, 34, 39] BGR=[205, 92, 13] RGB=[13, 92, 205] HSV=[108, 239, 205] GRAY=81
+triangle blue  bbox=[134, 227, 77, 71] BGR=[204, 85, 43] RGB=[43, 85, 204] HSV=[112, 201, 204] GRAY=86
+triangle red   bbox=[194, 124, 67, 71] BGR=[53, 23, 214] RGB=[214, 23, 53] HSV=[175, 228, 214] GRAY=84
+gray histogram (8 bins of 32 levels): [0, 168, 307031, 1, 0, 0, 0, 0]

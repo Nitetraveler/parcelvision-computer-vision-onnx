@@ -1,0 +1,130 @@
+========== TASK 7 PRETRAINED DETECTION ==========
+{
+  "images": {
+    "astronaut": [
+      {
+        "label": "person",
+        "score": 0.998,
+        "box": [
+          20.8,
+          20.2,
+          362.1,
+          499.0
+        ]
+      }
+    ],
+    "chelsea": [
+      {
+        "label": "cat",
+        "score": 0.994,
+        "box": [
+          1.2,
+          6.4,
+          407.1,
+          294.7
+        ]
+      },
+      {
+        "label": "carrot",
+        "score": 0.614,
+        "box": [
+          241.4,
+          227.7,
+          289.0,
+          265.1
+        ]
+      }
+    ],
+    "coffee": [
+      {
+        "label": "cup",
+        "score": 0.995,
+        "box": [
+          163.6,
+          18.7,
+          420.6,
+          310.9
+        ]
+      },
+      {
+        "label": "dining table",
+        "score": 0.969,
+        "box": [
+          9.3,
+          0.0,
+          595.5,
+          395.1
+        ]
+      }
+    ]
+  },
+  "latency_ms": {
+    "astronaut": 1601.6,
+    "chelsea": 1456.8,
+    "coffee": 1508.9
+  },
+  "nms_match": true
+}
+========== TASK 8 ONNX PARITY ==========
+{
+  "max_abs_diff": 1.4930963516235352e-05,
+  "argmax_agreement": 1.0,
+  "torch_ms": 2.131,
+  "ort_ms": 0.845
+}
+========== TASK 8 API PERFORMANCE ==========
+{
+  "requests": 450,
+  "api_accuracy": 1.0,
+  "p50_ms": 7.31,
+  "p95_ms": 20.44
+}
+========== API HEALTH ==========
+{
+  "status": "ok",
+  "model": "shape_cnn.onnx",
+  "classes": [
+    "circle",
+    "square",
+    "triangle"
+  ]
+}
+
+========== CONTAINER STATUS ==========
+CONTAINER ID   IMAGE           COMMAND                  CREATED          STATUS                    PORTS                      NAMES
+8cc6a5b466bb   shape-api:1.0   "uvicorn main:app --…"   28 seconds ago   Up 28 seconds (healthy)   127.0.0.1:8000->8000/tcp   shape-api
+User=appuser Health=healthy
+
+========== MODEL ARTIFACTS ==========
+total 4.2M
+-rw-rw-r-- 1 ubuntu ubuntu   40 Nov 28 18:25 classes.json
+-rw-rw-r-- 1 ubuntu ubuntu 2.1M Nov 28 18:27 shape_cnn.onnx
+-rw-rw-r-- 1 ubuntu ubuntu 2.1M Nov 28 18:25 shape_cnn.pt
+total 2.2M
+-rw-rw-r-- 1 ubuntu ubuntu   40 Nov 28 18:27 classes.json
+-rw-rw-r-- 1 ubuntu ubuntu 2.1M Nov 28 18:27 shape_cnn.onnx
+
+========== DELIVERABLES ==========
+PASS: nms.py
+PASS: task7_pretrained.py
+PASS: task8_export.py
+PASS: task8_api_eval.py
+PASS: out/task7_metrics.json
+PASS: out/task7_nms_experiments.json
+PASS: out/task8_metrics.json
+PASS: out/task8_api_metrics.json
+PASS: models/shape_cnn.onnx
+PASS: app/main.py
+PASS: app/preprocessing.py
+PASS: app/Dockerfile
+PASS: app/requirements.txt
+PASS: docs/optimisation-report.md
+PASS: docs/tasks7-8-notes.md
+
+========== RESOURCES ==========
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       1.6Gi       1.4Gi        15Mi       4.9Gi       6.0Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1   29G   12G   17G  41% /
+PASS: TASKS 7 AND 8 DELIVERABLES VERIFIED
